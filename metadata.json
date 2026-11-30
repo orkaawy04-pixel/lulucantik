@@ -1,0 +1,6 @@
+{
+  "name": "WashPlate",
+  "description": "WashPlate — Kasir Cuci Kendaraan dengan Pengenalan Plat Nomor berbasis Gemini Vision API dan Google Sheets.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
